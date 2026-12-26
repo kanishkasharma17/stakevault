@@ -1,0 +1,9 @@
+{
+  "network": "sepolia",
+  "chainId": 11155111,
+  "token": "0x0dea908e359DE9b7691cA2D97f47B5F31b169B70",
+  "vault": "0xdf618001e237de52721109398fb43cc9ddaD9EB6",
+  "deployer": "0x5c5D5D70D663fE7d52E6D34D317285B7299832C7",
+  "initialSupply": "1000000000000000000000000",
+  "rewardRate": "3170979198"
+}

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>StakeVault - Stake STK, earn rewards</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <header>
+      <h1>StakeVault</h1>
+      <p class="sub">Stake STK tokens and earn rewards every second.</p>
+    </header>
+
+    <section class="wallet">
+      <button id="connectBtn">Connect MetaMask</button>
+      <div id="account" class="muted">Not connected</div>
+      <div id="network" class="muted"></div>
+    </section>
+
+    <section class="grid" id="stats">
+      <div class="stat"><span>Wallet balance</span><strong id="walletBal">-</strong></div>
+      <div class="stat"><span>Your stake</span><strong id="stakedBal">-</strong></div>
+      <div class="stat"><span>Pending rewards</span><strong id="earned">-</strong></div>
+      <div class="stat"><span>Total staked</span><strong id="totalStaked">-</strong></div>
+      <div class="stat"><span>Reward reserve</span><strong id="reserve">-</strong></div>
+      <div class="stat"><span>Approx. APR</span><strong id="apr">-</strong></div>
+    </section>
+
+    <section class="actions">
+      <div class="action">
+        <label for="stakeAmt">Stake</label>
+        <div class="row">
+          <input id="stakeAmt" type="number" min="0" step="any" placeholder="Amount of STK" />
+          <button id="stakeBtn" disabled>Stake</button>
+        </div>
+      </div>
+      <div class="action">
+        <label for="unstakeAmt">Unstake</label>
+        <div class="row">
+          <input id="unstakeAmt" type="number" min="0" step="any" placeholder="Amount of STK" />
+          <button id="unstakeBtn" disabled>Unstake</button>
+          <button id="maxBtn" class="ghost" disabled>Max</button>
+        </div>
+      </div>
+      <div class="action">
+        <label>Rewards</label>
+        <button id="claimBtn" class="wide" disabled>Claim rewards</button>
+      </div>
+    </section>
+
+    <div id="status" class="status" role="status"></div>
+    <footer class="muted">Sepolia testnet only. Test tokens have no real value.</footer>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/ethers@6.13.4/dist/ethers.umd.min.js"></script>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
