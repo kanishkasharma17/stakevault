@@ -1,3 +1,4 @@
+![Tests](https://github.com/kanishkasharma17/stakevault/actions/workflows/test.yml/badge.svg)
 # StakeVault: ERC-20 Token & Staking dApp on Ethereum
 
 StakeVault is a small but complete blockchain project: an **ERC-20 token** and a **staking vault** written in **Solidity**, tested with **Hardhat (Mocha/Chai)**, deployed to the **Sepolia testnet**, and operated through a **JavaScript front end using ethers.js and MetaMask**.
