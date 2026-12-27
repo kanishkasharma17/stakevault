@@ -13,9 +13,12 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - name: Install dependencies (fresh, without the Windows lockfile)
+      - name: Install dependencies
         run: |
           rm -f package-lock.json
           npm install
+          EDR_VERSION=$(node -p "require('./node_modules/@nomicfoundation/edr/package.json').version")
+          echo "EDR version: $EDR_VERSION"
+          npm install --no-save "@nomicfoundation/edr-linux-x64-gnu@$EDR_VERSION"
       - run: npx hardhat compile
       - run: npx hardhat test
