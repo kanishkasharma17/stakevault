@@ -13,6 +13,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - run: npm install
+      - name: Install dependencies (fresh, without the Windows lockfile)
+        run: |
+          rm -f package-lock.json
+          npm install
       - run: npx hardhat compile
       - run: npx hardhat test
